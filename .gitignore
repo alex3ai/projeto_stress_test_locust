@@ -4,3 +4,5 @@ __pycache__/
 .vscode/
 *.csv
 *.log
+*.mp4
+palette.png
